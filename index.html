@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <title>Счётчик калорий</title>
+</head>
+<body>
+    <div class="container p-2">
+        <div class="row">
+            <div class="col-8">
+                <div class="card p-3 mb-4">
+                    <div class="row">
+                        <div class="col-1">
+                            <h2><i class="fa-regular fa-heart fa-xl mt-4" style="color: #1bbb1d;"></i></h2>
+                        </div>
+                        <div class="col-11">
+                            <big><big><b>Счётчик калорий</b><br></big></big>
+                            <small>Следите за питанием и достигайте целей</small>
+                        </div>
+                    </div>
+                    <div class="col-4 mt-3">
+                        <div class="row">
+                            <div class="col-2 mt-1"><i class="fa-regular fa-calendar fa-lg" style="color: #999999;"></i></div>
+                            <div class="col-10"><input class="form-control" id="inp1" type="date"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-2">
+                    <div class="col-12 card p-2 mb-3">
+                        <div class="row">
+                            <div class="col-11">
+                                <i class="fa-solid fa-mug-saucer fa-xl" style="color: #FFD43B;"></i>
+                                <big><b>Завтрак</b></big> : <span id="resCal1" class="fw-bold">0</span> ккал
+                            </div>
+                            <div class="col-1">
+                                <button onclick="f1()" style="color: #1bbb1d; border: none; background: none; cursor: pointer;"><big class="fa-2xl">+</big></button>
+                            </div>
+                        </div>
+                        <div id="resAll1" class="ps-4 mt-2 text-muted"></div>
+                    </div>
+
+                    <div class="col-12 card p-2 mb-3">
+                        <div class="row">
+                            <div class="col-11">
+                                <i class="fa-solid fa-sun fa-xl" style="color: #e7ff2e;"></i> <big><b>Обед</b></big> : <span id="resCal2" class="fw-bold">0</span> ккал
+                            </div>
+                            <div class="col-1">
+                                <button onclick="f2()" style="color: #1bbb1d; border: none; background: none; cursor: pointer;"><big class="fa-2xl">+</big></button>
+                            </div>
+                        </div>
+                        <div id="resAll2" class="ps-4 mt-2 text-muted"></div>
+                    </div>
+
+                    <div class="col-12 card p-2 mb-3">
+                        <div class="row">
+                            <div class="col-11">
+                                <i class="fa-solid fa-moon fa-xl" style="color: #ffea81;"></i> <big><b>Ужин</b></big> : <span id="resCal3" class="fw-bold">0</span> ккал
+                            </div>
+                            <div class="col-1">
+                                <button onclick="f3()" style="color: #1bbb1d; border: none; background: none; cursor: pointer;"><big class="fa-2xl">+</big></button>
+                            </div>
+                        </div>
+                        <div id="resAll3" class="ps-4 mt-2 text-muted"></div>
+                    </div>
+
+                    <div class="col-12 card p-2">
+                        <div class="row">
+                            <div class="col-11">
+                                <i class="fa-solid fa-apple-whole fa-xl" style="color: #f00000;"></i>
+                                <big><b>Перекус</b></big> : <span id="resCal4" class="fw-bold">0</span> ккал
+                            </div>
+                            <div class="col-1">
+                                <button onclick="f4()" style="color: #1bbb1d; border: none; background: none; cursor: pointer;"><big class="fa-2xl">+</big></button>
+                            </div>
+                        </div>
+                        <div id="resAll4" class="ps-4 mt-2 text-muted"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-4">
+                <div id="res1" class="res1"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
